@@ -1,0 +1,2 @@
+v1
+{"path":"file:///Users/nick/Downloads/dev/hw/DS-2002/DS2002-final/spark-warehouse/adventureworks_sales_dlh.db/fact_salesorderdetail/bronze/part-00000-181f710e-62a7-4c25-91e1-83c8b606d704-c000.snappy.parquet","size":1890332,"isDir":false,"modificationTime":1766088784281,"blockReplication":1,"blockSize":33554432,"action":"add"}

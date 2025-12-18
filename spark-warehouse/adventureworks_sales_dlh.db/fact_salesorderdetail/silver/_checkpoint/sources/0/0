@@ -1,0 +1,4 @@
+v1
+{"path":"file:///Users/nick/Downloads/dev/hw/DS-2002/DS2002-final/spark-warehouse/adventureworks_sales_dlh.db/fact_salesorderdetail/bronze/part-00000-b2c6c863-73e5-485e-b92c-ef8cfcaca368-c000.snappy.parquet","timestamp":1766088783789,"batchId":0}
+{"path":"file:///Users/nick/Downloads/dev/hw/DS-2002/DS2002-final/spark-warehouse/adventureworks_sales_dlh.db/fact_salesorderdetail/bronze/part-00000-181f710e-62a7-4c25-91e1-83c8b606d704-c000.snappy.parquet","timestamp":1766088784281,"batchId":0}
+{"path":"file:///Users/nick/Downloads/dev/hw/DS-2002/DS2002-final/spark-warehouse/adventureworks_sales_dlh.db/fact_salesorderdetail/bronze/part-00000-73c6a5fd-bc26-4aa6-ac05-425dbf44855f-c000.snappy.parquet","timestamp":1766088784812,"batchId":0}
